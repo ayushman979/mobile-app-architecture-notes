@@ -17,6 +17,18 @@ Read the guides on the [site](https://ayushman979.github.io/mobile-app-architect
 - Mobile App Backend and API Planning for Seattle Founders
 - Mobile App Security Checklist for Seattle Businesses
 
+
+## Final batch location guides
+
+- [TestFlight Beta Testing Plan for San Francisco iOS Apps](testflight-beta-testing-plan-for-san-francisco-ios-apps.md)
+- [iOS App Privacy Checklist for San Francisco Businesses](ios-app-privacy-checklist-for-san-francisco-businesses.md)
+- [Mobile App Backend and API Planning for New York Founders](mobile-app-backend-and-api-planning-for-new-york-founders.md)
+- [Mobile App Security Checklist for New York Businesses](mobile-app-security-checklist-for-new-york-businesses.md)
+- [Mobile App Backend and API Planning for London Founders](mobile-app-backend-and-api-planning-for-london-founders.md)
+- [Mobile App Security Checklist for London Businesses](mobile-app-security-checklist-for-london-businesses.md)
+- [Mobile App Backend and API Planning for Dubai Founders](mobile-app-backend-and-api-planning-for-dubai-founders.md)
+- [Mobile App Security Checklist for Dubai Businesses](mobile-app-security-checklist-for-dubai-businesses.md)
+
 ## About
 
 Guides maintained by Ayushman Singh, founder of Backlinks Work, an India-based (Lucknow) agency founded in January 2024 that serves US, UK and UAE clients remotely.

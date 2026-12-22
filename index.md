@@ -19,3 +19,14 @@ Short, practical notes on planning, structuring, testing and securing mobile app
 - [Mobile App Security Checklist for Dallas Businesses](mobile-app-security-checklist-for-dallas-businesses.html)
 - [Mobile App Backend and API Planning for Seattle Founders](mobile-app-backend-and-api-planning-for-seattle-founders.html)
 - [Mobile App Security Checklist for Seattle Businesses](mobile-app-security-checklist-for-seattle-businesses.html)
+
+## More location guides (final batch: Houston, Atlanta, Miami, Rochester, Texas, Manchester, Birmingham, Leeds, Sharjah, San Francisco iOS, New York, London, Dubai)
+
+- [TestFlight Beta Testing Plan for San Francisco iOS Apps](testflight-beta-testing-plan-for-san-francisco-ios-apps.html)
+- [iOS App Privacy Checklist for San Francisco Businesses](ios-app-privacy-checklist-for-san-francisco-businesses.html)
+- [Mobile App Backend and API Planning for New York Founders](mobile-app-backend-and-api-planning-for-new-york-founders.html)
+- [Mobile App Security Checklist for New York Businesses](mobile-app-security-checklist-for-new-york-businesses.html)
+- [Mobile App Backend and API Planning for London Founders](mobile-app-backend-and-api-planning-for-london-founders.html)
+- [Mobile App Security Checklist for London Businesses](mobile-app-security-checklist-for-london-businesses.html)
+- [Mobile App Backend and API Planning for Dubai Founders](mobile-app-backend-and-api-planning-for-dubai-founders.html)
+- [Mobile App Security Checklist for Dubai Businesses](mobile-app-security-checklist-for-dubai-businesses.html)
